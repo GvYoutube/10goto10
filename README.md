@@ -12,7 +12,7 @@ It simply compiles and runs `emulate.c` and it emulates the Applesoft BASIC prog
 
 ## How do I install it?
 
-Soon, you'll be able to run `sudo apt install 10goto10`, but as of now, just download the code as a zip and run `sh intro.sh`.
+This is coming soon.
 
 
 Minimal AI assictance was used, but not all of it was vibe coded. 
