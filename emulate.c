@@ -319,8 +319,9 @@ static void show_startup_screen(void)
 {
     printf("\033[32;40m\033[2J\033[H");
     puts("****************************************");
-    puts("*  APPLESOFT [] FLOATING POINT BASIC   *");
+    puts("*  APPLESOFT ][ FLOATING POINT BASIC   *");
     puts("****************************************");
+    // cpyright notice
     puts("Use for 10goto10. All rights go to Apple Inc. 10goto10 is not an official Apple software product nor endorsed by Apple.");
     puts("\nREADY");
 }
