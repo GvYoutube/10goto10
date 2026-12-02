@@ -14,6 +14,7 @@ ask_yes_no() {
 }
 printf '\033[32mWelcome to 10goto10!\033[0m\n'
 compiled=no
+# TODO: fix this to where it detects if 10goto10_emu exists as a compiled exec
 if ask_yes_no 'Would you like to compile the emulator first? This is required if you want to use the emulator to start or run a BASIC program. [y/n] '; then
     make -C "$script_dir" 10goto10
     compiled=yes
@@ -31,5 +32,5 @@ if [ "$compiled" = no ]; then
     fi
     make -C "$script_dir" 10goto10
 fi
-exec "$script_dir/10goto10" "$mode"
+exec "$script_dir/10goto10_emu" "$mode"
 
